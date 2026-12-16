@@ -8,13 +8,14 @@ on:
 permissions:
   contents: write
 
+env:
+  GIT_DEFAULT_HASH: sha256
+
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  env:
-    GIT_DEFAULT_HASH: sha256
   build-deploy:
     runs-on: ubuntu-latest
     steps:
