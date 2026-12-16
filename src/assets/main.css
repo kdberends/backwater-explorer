@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+}
+
+/* Chart element styles (classes set by protoSteadyFlowApp) */
+.waterline {
+  stroke: var(--color-info);
+  stroke-width: 2;
+}
+.bedline {
+  stroke: var(--color-base-content);
+  stroke-width: 2;
+}
+.archiveline {
+  stroke: var(--color-warning);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+.differenceline {
+  stroke: var(--color-error);
+  stroke-width: 2;
+}
+.SteadyflowParticle {
+  fill: var(--color-base-content);
+}
+.BackWaterTips {
+  fill: var(--color-accent);
+  opacity: 0.8;
+}
+.BackWaterTipsText {
+  fill: var(--color-accent-content);
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
