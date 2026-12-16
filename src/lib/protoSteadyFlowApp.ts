@@ -1,5 +1,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import * as d3 from 'd3'
+// Side-effect import: patches selection.prototype.transition/interrupt.
+// d3 declares "sideEffects": false, so without this the production build tree-shakes it away.
+import 'd3-transition'
 
 /*
  * Port of protoSteadyFlowApp.js to TypeScript for use within Vue.
